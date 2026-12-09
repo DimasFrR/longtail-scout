@@ -1,0 +1,4 @@
+.env
+scout-state/
+__pycache__/
+*.pyc
