@@ -127,7 +127,10 @@ committed). Data by CoinGecko API.
 - [x] Day-1 core: client, policy, monitor, runner, 16 mocked tests green.
 - [x] Live run with the Demo key (9 Dec 2026, see table above).
 - [x] GitHub repo `DimasFrR/longtail-scout` (public).
-- [ ] Demo video (≤ 3 min) + submit by 15 Dec 23:59 UTC.
+- [x] Demo video rendered (2:16, 1280x720, English narration) — upload
+  to YouTube pending; link to be added here on submit.
+- [ ] Submit on Superteam Earn by 15 Dec 23:59 UTC (needs the user's
+  Superteam Earn profile/login).
 - [ ] Mint/freeze authority stretch check (Solana RPC).
 
 ## License
