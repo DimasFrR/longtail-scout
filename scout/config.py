@@ -6,8 +6,12 @@ never signs, never moves funds.
 
 No secrets live here. The CoinGecko API key comes from the environment
 (COINGECKO_API_KEY) at runtime only and is never printed, logged or
-committed. The key was emailed to the user when he registered for the
-hackathon Analyst access on 2 Dec 2026 (valid until 31 Dec 2026).
+committed. Key status 9 Dec 2026: the user holds a free Demo key from
+the CoinGecko Developer Dashboard (created 9 Dec 2026). The free
+hackathon Analyst key was never claimed (Tally form
+https://tally.so/r/4arjxO until 12 Dec 23:59 UTC, needs a Superteam
+Earn profile link); if it is claimed later, switch the default below
+back to "pro".
 
 Endpoints verified against CoinGecko docs, 8 Dec 2026:
 - GET /onchain/networks/solana/trending_pools  (discovery)
@@ -20,9 +24,8 @@ Endpoints verified against CoinGecko docs, 8 Dec 2026:
 - GET /onchain/networks/solana/pools/{address}/ohlcv/{timeframe}
 Key types: Demo key -> https://api.coingecko.com/api/v3, header
 x-cg-demo-api-key. Paid/Analyst key -> https://pro-api.coingecko.com/api/v3,
-header x-cg-pro-api-key. The hackathon Analyst key is a paid-plan key,
-so the default here is "pro"; set COINGECKO_API_TYPE=demo only if the
-key email says Demo.
+header x-cg-pro-api-key. The default here is "demo" (the key on file
+is a Demo key); set COINGECKO_API_TYPE=pro only for a paid/Analyst key.
 """
 
 import os
@@ -31,7 +34,7 @@ AGENT_NAME = "Solana Long-Tail Scout"
 NETWORK = "solana"
 
 # ------------------------------------------------------------ CoinGecko API
-API_TYPE = os.environ.get("COINGECKO_API_TYPE", "pro").strip().lower()
+API_TYPE = os.environ.get("COINGECKO_API_TYPE", "demo").strip().lower()
 if API_TYPE == "demo":
     BASE_URL = "https://api.coingecko.com/api/v3/onchain"
     API_KEY_HEADER = "x-cg-demo-api-key"

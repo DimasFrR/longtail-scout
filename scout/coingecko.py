@@ -37,9 +37,10 @@ def _http_get(path, params=None, timeout=config.REQUEST_TIMEOUT_SECS):
     key = api_key()
     if not key:
         raise CoinGeckoError(
-            f"{config.API_KEY_ENV} is not set. The hackathon Analyst key was "
-            "emailed to you on 2 Dec 2026 — paste it into the vault or export "
-            f"it as {config.API_KEY_ENV} and re-run. It is never stored here."
+            f"{config.API_KEY_ENV} is not set. Get a key from the "
+            "CoinGecko Developer Dashboard (Demo is free) and paste it "
+            f"into the vault or export it as {config.API_KEY_ENV} and "
+            "re-run. It is never stored here."
         )
     url = config.BASE_URL + path
     if params:
