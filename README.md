@@ -93,8 +93,10 @@ Tiers: **AMAN ≥ 70**, **ALERT 45–69**, **HINDARI < 45**.
   `baton` 85/100 (liquidity $275,219, top-10 19.7%, 20,425 holders).
   Worst: `Poppy` 45/100 (top-10 37.2%, down 70% in 24h). Every token
   was capped at ALERT because mint/freeze authority is unverifiable
-  via CoinGecko — see below. The free Analyst key was never claimed;
-  the project runs on the Demo key.
+  via CoinGecko — see below. The free Analyst key has not been issued
+  yet — the claim is in progress (Superteam Earn profile:
+  https://superteam.fun/earn/t/artdizy); the project runs on the
+  Demo key.
 - The Demo plan does **not** include the `top_holders` endpoint
   (Analyst plan and above), so the largest single-holder share stays
   unknown and holder-concentration scoring uses only the free token
@@ -129,8 +131,9 @@ committed). Data by CoinGecko API.
 - [x] GitHub repo `DimasFrR/longtail-scout` (public).
 - [x] Demo video rendered (2:16, 1280x720, English narration) — upload
   to YouTube pending; link to be added here on submit.
-- [ ] Submit on Superteam Earn by 15 Dec 23:59 UTC (needs the user's
-  Superteam Earn profile/login).
+- [ ] Submit on Superteam Earn by 15 Dec 23:59 UTC (user's profile:
+  https://superteam.fun/earn/t/artdizy — submit from his logged-in
+  browser).
 - [ ] Mint/freeze authority stretch check (Solana RPC).
 
 ## License

@@ -9,9 +9,10 @@ No secrets live here. The CoinGecko API key comes from the environment
 committed. Key status 9 Dec 2026: the user holds a free Demo key from
 the CoinGecko Developer Dashboard (created 9 Dec 2026). The free
 hackathon Analyst key was never claimed (Tally form
-https://tally.so/r/4arjxO until 12 Dec 23:59 UTC, needs a Superteam
-Earn profile link); if it is claimed later, switch the default below
-back to "pro".
+https://tally.so/r/4arjxO until 12 Dec 23:59 UTC; the user's
+Superteam Earn profile is https://superteam.fun/earn/t/artdizy,
+claim in progress); if the key is issued later, switch the default
+below back to "pro".
 
 Endpoints verified against CoinGecko docs, 8 Dec 2026:
 - GET /onchain/networks/solana/trending_pools  (discovery)
